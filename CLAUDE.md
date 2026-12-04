@@ -9,7 +9,7 @@ Brief complet : `~/Downloads/PROMPT_SITE_LILI.md`. Sources de contenu validées 
 - Étape 2 faite : Antonin a choisi la **piste C, le studio** (21/11/2026). Les pistes A et B restent dans `pistes/` pour mémoire (exclues par `robots.txt`).
 - Étape 3 faite : site complet avec emplacements `[À COMPLÉTER]`.
 - Reste : étape 4 (médias et missions par client), puis branchement de lilirouzier.com. Pas de page d'adieu ni de redirection Wix : Antonin ferme le site Wix (21/11/2026). Domaine lilirouzier.com : acheté chez Wix le 11/11/2023, payé jusqu'au 11/11/2029, DNS chez Wix, aucun site branché dessus (404). Aucun reçu dans la boîte Gmail d'Antonin : probablement sur le compte Wix de Lili. Le transférer (ou au moins changer ses DNS) avant de fermer le compte Wix. lilirouzier.fr est libre.
-- Dépôt public `ar-conseil/lili-rouzier`, préversion sur https://ar-conseil.github.io/lili-rouzier/ (avec les encadrés à compléter). Ne pas ajouter `CNAME` avant que le DNS de lilirouzier.com pointe vers GitHub Pages.
+- Dépôt public `ar-conseil/lili-rouzier`, préversion sur https://ar-conseil.github.io/lili-rouzier/ (avec les encadrés à compléter). Fichier `CNAME` (lilirouzier.com) ajouté le 04/12/2026, le jour du branchement du DNS chez Scaleway.
 - Aperçu local : `python3 -m http.server 8742` à la racine, puis http://localhost:8742/
 
 ## Structure
@@ -21,7 +21,9 @@ Brief complet : `~/Downloads/PROMPT_SITE_LILI.md`. Sources de contenu validées 
 - `outils/partage.html` : source de l'image de partage `assets/img/partage.jpg` (capture 1200 × 630 avec Chrome sans interface).
 - Formulaire de contact : envoi par FormSubmit en attendant le cockpit (`assets/site.js`, constante `ALIAS`). Activé par Lili le 21/11/2026 (alias renseigné). Champ piège `_honey` et un envoi par minute. Une nouvelle activation sera peut-être demandée par FormSubmit au passage sur lilirouzier.com.
 
-## Passage sur lilirouzier.com (en cours, 21/11/2026)
+## Passage sur lilirouzier.com (branché le 04/12/2026)
+
+- 04/12/2026, avec l'accord écrit d'Antonin : zone DNS créée chez Scaleway (organisation et projet « Lili Rouzier », distincte de celle d'Evoa) avec les enregistrements GitHub Pages et, par précaution, ceux de Google ; serveurs de noms passés de Wix à ns0/ns1.dom.scw.cloud ; renouvellement automatique activé ; fichier `CNAME` ajouté. Reste : HTTPS forcé dans les réglages Pages une fois le certificat prêt, fiche Google Business, nouvel essai du formulaire.
 
 - Transfert de lilirouzier.com de Wix vers **Scaleway** (choix d'Antonin). Code de transfert demandé le 21/11/2026, envoyé à la boîte Gmail de Lili ; c'est Antonin qui le saisit chez Scaleway. Commande payée le 21/11/2026 (projet Scaleway « Lili Rouzier », 12,34 €), opération « Transfer domain » en attente ; la zone DNS n'est modifiable qu'une fois le transfert terminé. Penser à activer le renouvellement automatique (désactivé par défaut) et à vérifier la date d'échéance réelle. Les deux sites Wix sont dans la corbeille (conservés 90 jours) ; l'ancienne adresse wixsite répond 404.
 - Le domaine porte des e-mails Google (Google Workspace probable) : à recopier tels quels dans la zone DNS Scaleway, sinon la messagerie de Lili est coupée.
