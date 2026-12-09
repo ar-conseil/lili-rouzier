@@ -70,9 +70,9 @@
       const email = f.elements.email ? f.elements.email.value.trim() : "";
       const donnees = {
         "E-mail": email,
-        "Demande": "Souhaite être recontacté(e)",
+        "Demande": "Demande de devis",
         _replyto: email,
-        _subject: `Site : demande de contact de ${email}`,
+        _subject: `Site : demande de devis de ${email}`,
         _template: "table",
         _captcha: "false",
         _honey: "",
@@ -438,7 +438,7 @@ document.querySelectorAll(".apparait").forEach((el) => {
     bande.addEventListener("click", (e) => {
       const mot = e.target.closest(".piste-texte span");
       if (!mot || bouge > 6) return;
-      const cible = [...document.querySelectorAll(".services-grille li h3")].find((h) => h.textContent.trim() === mot.textContent.trim());
+      const cible = [...document.querySelectorAll("#services .lignes > li > h3")].find((h) => h.textContent.trim() === mot.textContent.trim());
       if (!cible) return;
       const li = cible.closest("li");
       li.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -458,7 +458,7 @@ document.querySelectorAll(".apparait").forEach((el) => {
     const haut = methode.getBoundingClientRect().top + window.scrollY;
     window.scrollTo({ top: haut + progEtape(i) * (methode.offsetHeight - window.innerHeight), behavior: "smooth" });
   };
-  if (methode && liste && ordi) {
+  if (methode && liste && ordi && liste.children.length > 3) { // trois étapes ou moins : la liste reste verticale
     methode.classList.add("horizontale");
     const scene = methode.querySelector(".grille"), figure = methode.querySelector("figure");
     rail = document.createElement("div"); rail.className = "rail";

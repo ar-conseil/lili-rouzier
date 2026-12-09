@@ -57,6 +57,13 @@ Brief complet : `~/Downloads/PROMPT_SITE_LILI.md`. Sources de contenu validées 
 - Demande du 09/12/2026 : le site est une page d'atterrissage où le visiteur laisse son e-mail pour être recontacté. Le grand formulaire (nom, entreprise, réseaux, budget, message) est remplacé par un seul champ e-mail (`form.rappel`), présent deux fois : dans l'accueil, à la place des deux boutons, et dans le contact, avec la photo `lili-cafe-fauteuil` à droite.
 - Même envoi FormSubmit (`form[data-contact]` dans `assets/site.js`) : le message reçu contient l'e-mail et « Souhaite être recontacté(e) ». Champ piège et un envoi par minute conservés. Page Confidentialité mise à jour (seul l'e-mail est collecté).
 
+## Brief « landing page » de Lili (09/12/2026)
+
+- Le 09/12/2026, un brief complet a été collé dans la conversation : landing page en six sections, avec ses titres entre guillemets et des mots-clés de référencement. Il remplace la consigne « site allégé » pour les textes : les titres et phrases cités dans le brief sont repris tels quels (y compris « Développez votre visibilité », « attirer de nouveaux clients »), le reste est écrit dans la voix de Lili.
+- Ordre de l'accueil : accueil (H1 « Community manager freelance / Développez votre visibilité sur les réseaux sociaux », deux boutons), bandeau des marques, À propos (`.valeurs.atouts`, cinq points), prestations (`ul.lignes.prestations`, quatre blocs avec `ul.details`), photo du café, bande de texte, « Une communication qui vous ressemble » (`.pourquoi`, fond rose pâle), méthode en trois étapes (`.parcours.trois`, verticale : le rail horizontal ne s'active qu'à partir de quatre étapes), puis clients, Instagram, avis, duo, questions et contact.
+- Contact : champ e-mail seul, bouton « Demander un devis ». Pas d'adresse e-mail affichée (règle « jamais en clair »), alors que le brief en demandait une.
+- Non tranché : le brief demande des « couleurs douces » ; le design sombre a été gardé, seule la section `.pourquoi` est en rose pâle. Les sections hors brief (clients, Instagram, avis, questions) ont été conservées. La mention « depuis douze ans » a disparu de la page (jamais confirmée).
+
 ## Mobile (22/11/2026)
 
 - Refonte téléphone après retour d'Antonin : icône de menu (deux traits qui deviennent une croix), menu plein écran avec raccourcis Appeler / WhatsApp / Instagram, accueil photo au-dessus et texte dessous, bouton flottant « Parlons de votre projet » entre l'accueil et le contact, en-tête opaque au défilement.
