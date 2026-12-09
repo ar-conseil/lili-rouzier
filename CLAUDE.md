@@ -52,6 +52,11 @@ Brief complet : `~/Downloads/PROMPT_SITE_LILI.md`. Sources de contenu validées 
 - Menu « Clients » et bouton « Quelques clients » à la place de « Réalisations ». La liste des clients de l'accueil n'est plus cliquable (`div.ligne` à la place des liens, même animation de couleur au survol). Les cinq pages `realisations/<marque>/` restent dans le dépôt mais sans lien, en `noindex` et hors de `sitemap.xml` : à rebrancher seulement si Lili fournit les missions.
 - Ne pas rajouter de texte descriptif ni d'engagement sans demande explicite.
 
+## Page d'atterrissage (09/12/2026)
+
+- Demande du 09/12/2026 : le site est une page d'atterrissage où le visiteur laisse son e-mail pour être recontacté. Le grand formulaire (nom, entreprise, réseaux, budget, message) est remplacé par un seul champ e-mail (`form.rappel`), présent deux fois : dans l'accueil, à la place des deux boutons, et dans le contact, avec la photo `lili-cafe-fauteuil` à droite.
+- Même envoi FormSubmit (`form[data-contact]` dans `assets/site.js`) : le message reçu contient l'e-mail et « Souhaite être recontacté(e) ». Champ piège et un envoi par minute conservés. Page Confidentialité mise à jour (seul l'e-mail est collecté).
+
 ## Mobile (22/11/2026)
 
 - Refonte téléphone après retour d'Antonin : icône de menu (deux traits qui deviennent une croix), menu plein écran avec raccourcis Appeler / WhatsApp / Instagram, accueil photo au-dessus et texte dessous, bouton flottant « Parlons de votre projet » entre l'accueil et le contact, en-tête opaque au défilement.

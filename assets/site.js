@@ -59,25 +59,20 @@
       if (!f.reportValidity()) return;
 
       // Champ piège rempli : un robot. On fait comme si tout allait bien.
-      if (f.elements._honey && f.elements._honey.value) { f.reset(); dire("Merci, votre message est bien parti."); return; }
+      if (f.elements._honey && f.elements._honey.value) { f.reset(); dire("Merci, c’est noté."); return; }
 
       let dernier = 0;
       try { dernier = Number(localStorage.getItem("lili-dernier-envoi")) || 0; } catch {}
-      if (Date.now() - dernier < ATTENTE_MS) { dire("Votre message vient de partir. Patientez une minute avant d’en envoyer un autre."); return; }
+      if (Date.now() - dernier < ATTENTE_MS) { dire("Votre demande vient d’être envoyée. Patientez une minute avant d’en envoyer une autre."); return; }
 
       if (!ALIAS) { dire("Le formulaire n’est pas encore ouvert. Écrivez-moi sur Instagram ou LinkedIn en attendant."); return; }
 
-      const v = (nom) => (f.elements[nom] ? f.elements[nom].value.trim() : "");
-      const reseaux = [...f.querySelectorAll('input[name="reseaux"]:checked')].map((c) => c.value).join(", ");
+      const email = f.elements.email ? f.elements.email.value.trim() : "";
       const donnees = {
-        "Nom": v("nom"),
-        "Entreprise": v("entreprise"),
-        "E-mail": v("email"),
-        "Réseaux": reseaux || "Non précisé",
-        "Besoin": v("besoin"),
-        "Budget mensuel": v("budget") || "Non précisé",
-        _replyto: v("email"),
-        _subject: `Site : nouveau message de ${v("nom")}`,
+        "E-mail": email,
+        "Demande": "Souhaite être recontacté(e)",
+        _replyto: email,
+        _subject: `Site : demande de contact de ${email}`,
         _template: "table",
         _captcha: "false",
         _honey: "",
@@ -95,7 +90,7 @@
         if (!r.ok || String(json.success) !== "true") throw new Error(json.message || r.status);
         try { localStorage.setItem("lili-dernier-envoi", String(Date.now())); } catch {}
         f.reset();
-        dire("Merci, votre message est bien parti.");
+        dire("Merci, c’est noté. Je vous recontacte.");
       } catch (err) {
         dire("L’envoi n’a pas marché. Réessayez dans un instant, ou écrivez-moi sur Instagram ou LinkedIn.");
       } finally {
