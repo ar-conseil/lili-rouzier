@@ -49,7 +49,7 @@ Brief complet : `~/Downloads/PROMPT_SITE_LILI.md`. Sources de contenu validées 
 
 - Décision après l'audit des textes : « le minimum d'info », « on va trop loin », « c'est juste une interface pour prendre contact ». Choix retenu : toutes les sections restent, chacune réduite à une ligne, sans promesse ni détail.
 - Services, étapes de la méthode et valeurs : les titres seuls. « Qui je suis » : une phrase et la signature. Questions : réponses d'une ligne (le bloc FAQPage en tête de page doit rester identique). Contact : plus de ligne « Je réponds… ». Message d'envoi sans « très vite ».
-- Menu « Clients » et bouton « Quelques clients » à la place de « Réalisations » : les cinq pages clients sont toujours vides.
+- Menu « Clients » et bouton « Quelques clients » à la place de « Réalisations ». La liste des clients de l'accueil n'est plus cliquable (`div.ligne` à la place des liens, même animation de couleur au survol). Les cinq pages `realisations/<marque>/` restent dans le dépôt mais sans lien, en `noindex` et hors de `sitemap.xml` : à rebrancher seulement si Lili fournit les missions.
 - Ne pas rajouter de texte descriptif ni d'engagement sans demande explicite.
 
 ## Mobile (22/11/2026)
