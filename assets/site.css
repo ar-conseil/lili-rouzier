@@ -1003,3 +1003,8 @@ p { hyphens: auto; -webkit-hyphens: auto; }
   .contact-photo { max-width: none; }
   .contact-photo img { aspect-ratio: 4 / 3; object-position: 50% 30%; }
 }
+
+/* Bouton « Espace clients » (lien vers le studio), à droite du menu : 09/12/2026 */
+.nav .bouton.fil { margin-left: -16px; }
+.page-cas .entete:not(.resserre) .nav .bouton.fil { background: transparent; color: var(--sur-marque); border-color: var(--sur-marque); }
+@media (max-width: 980px) { .nav .bouton.fil { margin-left: 0; margin-top: 12px; } }
