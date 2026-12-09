@@ -1008,3 +1008,14 @@ p { hyphens: auto; -webkit-hyphens: auto; }
 .nav .bouton.fil { margin-left: -16px; }
 .page-cas .entete:not(.resserre) .nav .bouton.fil { background: transparent; color: var(--sur-marque); border-color: var(--sur-marque); }
 @media (max-width: 980px) { .nav .bouton.fil { margin-left: 0; margin-top: 12px; } }
+/* Site allégé (09/12/2026) : services, étapes et valeurs réduits à leur titre */
+.services-grille li.autre p { margin-top: 10px; }
+.valeurs li { grid-template-columns: 1fr; }
+@media (max-width: 760px) {
+  .services-grille li > h3:last-child { margin-bottom: 18px; }
+}
+.moi .texte p.grand { -webkit-hyphens: manual; hyphens: manual; text-wrap: balance; }
+@media (min-width: 981px) {
+  .methode.horizontale { height: 260vh; }
+  .methode.horizontale .parcours h3 { margin-top: clamp(14px, 1.6vw, 24px); font-size: clamp(28px, 2.7vw, 42px); }
+}

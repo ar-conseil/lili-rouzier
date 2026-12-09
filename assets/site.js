@@ -95,7 +95,7 @@
         if (!r.ok || String(json.success) !== "true") throw new Error(json.message || r.status);
         try { localStorage.setItem("lili-dernier-envoi", String(Date.now())); } catch {}
         f.reset();
-        dire("Merci, votre message est bien parti. Je vous réponds très vite.");
+        dire("Merci, votre message est bien parti.");
       } catch (err) {
         dire("L’envoi n’a pas marché. Réessayez dans un instant, ou écrivez-moi sur Instagram ou LinkedIn.");
       } finally {

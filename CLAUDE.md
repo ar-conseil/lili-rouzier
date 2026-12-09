@@ -45,6 +45,13 @@ Brief complet : `~/Downloads/PROMPT_SITE_LILI.md`. Sources de contenu validées 
 - Emplacements : `lili-cafe-table` dans la méthode (à la place de `lili-rue`), `lili-cafe-portrait` dans « Qui je suis » (à la place de `lili-studio-tabouret`), `lili-cafe-vitre` et `lili-cafe-portrait-nb` en duo décalé entre les avis et les questions (`.duo`), `lili-cafe-fauteuil` (au téléphone) sous les coordonnées du contact (`.contact-photo`).
 - `lili-cafe-tasse` (queue de cheval, tasse) n'est pas utilisée : trop proche de la grande photo du café. `lili-rue` et `lili-studio-tabouret` restent dans `assets/img/` si on veut revenir en arrière.
 
+## Site allégé (09/12/2026)
+
+- Décision après l'audit des textes : « le minimum d'info », « on va trop loin », « c'est juste une interface pour prendre contact ». Choix retenu : toutes les sections restent, chacune réduite à une ligne, sans promesse ni détail.
+- Services, étapes de la méthode et valeurs : les titres seuls. « Qui je suis » : une phrase et la signature. Questions : réponses d'une ligne (le bloc FAQPage en tête de page doit rester identique). Contact : plus de ligne « Je réponds… ». Message d'envoi sans « très vite ».
+- Menu « Clients » et bouton « Quelques clients » à la place de « Réalisations » : les cinq pages clients sont toujours vides.
+- Ne pas rajouter de texte descriptif ni d'engagement sans demande explicite.
+
 ## Mobile (22/11/2026)
 
 - Refonte téléphone après retour d'Antonin : icône de menu (deux traits qui deviennent une croix), menu plein écran avec raccourcis Appeler / WhatsApp / Instagram, accueil photo au-dessus et texte dessous, bouton flottant « Parlons de votre projet » entre l'accueil et le contact, en-tête opaque au défilement.
@@ -71,6 +78,8 @@ Antonin l'a demandé explicitement : le site ne doit pas avoir l'air fait par un
 - Lili parle à la première personne, simplement, comme sur son ancien site (« Je vous écoute », « Dites-moi tout », « Envie de vous lancer ? »).
 - Phrases courtes et concrètes. Une idée par phrase.
 - Interdits : les antithèses « X, pas Y » ; les formules choc à deux points ; les triades d'adjectifs ; « Ce qui change tout », « Découvrez », « Boostez », « sur-mesure », « 360° », « passionnée » ; les émoticônes ; le tiret cadratin comme ponctuation.
+- Registre soigné (retours d'Antonin, 09/12/2026) : il trouve les tournures orales ou télégraphiques « grossières » (exemple refusé : « Vous le relisez, on corrige, puis je programme »). Phrases complètes, vocabulaire précis, pas de « ça », « vite », « pour de vrai », « ce qui marche ». Pour une publication, dire « publiée » ou « en ligne », jamais « partie ».
+- Pas de promesse absolue qu'une freelance seule ne peut pas tenir (« rien ne part sans votre accord », « quelqu'un répond », « à l'heure », « très vite »).
 - Typographie française : apostrophe ’, guillemets « » avec espaces insécables, espace fine insécable avant ; : ! ?
 
 ### Visuel
